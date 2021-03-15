@@ -1,6 +1,7 @@
 1. Hvað er leikjavél?  
 Leikjavél er hugbúnaður hannaður sérstaklega til þess að gera tölvuleiki.  
 2. Útskýrðu e. GameLoop í Unity.  
+GameLoop inniheldur nokkur föll eins og Awake(), Start(), Update(), FixedUpdate(), LateUpdate() og þetta eru föll sem að eru flest nauðsynleg til þess að keyra leik.  
 3. Hvað er e. asset? Nefndu algengar tegundir.  
 Assets eru allir hlutir sem að eru í leik t.d. bílar, hús og karakterar.  
 4. Hvað er e. game object og hvernig tengist það e. components í e. Inspector?  
