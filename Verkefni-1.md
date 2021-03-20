@@ -1,3 +1,4 @@
+Myndband: https://youtu.be/YSTPnWvO1zc  
 1. Hvað er leikjavél?  
 Leikjavél er hugbúnaður hannaður sérstaklega til þess að gera tölvuleiki.  
 2. Útskýrðu e. GameLoop í Unity.  
